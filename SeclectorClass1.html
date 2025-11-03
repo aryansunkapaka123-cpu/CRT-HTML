@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The History Creators</title>
+    <style>
+        /* --- GENERAL STYLES --- */
+        /* Applying the class to the <body> element in the HTML for background */
+        body.body {
+            /* Using a high-resolution, light background image */
+            background-image: url('http://googleusercontent.com/image_collection/image_retrieval/11803312463801941530_0');
+            background-repeat: no-repeat;
+            background-size: cover; /* Ensures the image covers the whole background */
+            background-attachment: fixed; /* Keeps the background static while scrolling */
+            background-color: #f4f7f9; /* Fallback color */
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        
+        h2 {
+            color: #004080; 
+            text-align: center;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #ffd700; /* Gold underline */
+            margin-bottom: 30px;
+            background-color: rgba(255, 255, 255, 0.9); /* Slightly transparent white background for readability */
+            padding-top: 10px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        /* --- SHARED CARD STYLES (.one and .two) --- */
+        .one, .two {
+            font-size: 18px; 
+            line-height: 1.6;
+            color: #333; 
+            font-weight: normal; 
+            background-color: rgba(255, 255, 255, 0.95); /* Nearly opaque white background for text */
+            padding: 20px; /* Essential padding */
+            margin-bottom: 25px;
+            border: 1px solid rgb(200, 200, 200); /* Lighter border */
+            border-left: 5px solid #cc0000; /* Red accent bar for impact */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); 
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+
+        /* Specific border-radius from your input */
+        .one {
+            border-radius: 40px; 
+        }
+
+        .two {
+            border-radius: 10px;
+        }
+
+        /* --- INTERACTIVE HOVER EFFECT --- */
+        .one:hover, .two:hover {
+            transform: translateY(-5px); /* Lifts the card */
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); /* Deepens the shadow */
+            cursor: pointer;
+        }
+
+        /* --- NAME & READ MORE BUTTON STYLES --- */
+        .name {
+            font-weight: bold;
+            color: #004080; /* Dark blue emphasis for names */
+            font-size: 24px;
+            display: block; 
+            margin-bottom: 5px;
+        }
+        
+        .read-more-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 15px; 
+            background-color: #cc0000; /* Red button for call-to-action */
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+        
+        .read-more-btn:hover {
+            background-color: #e60000; /* Brighter red on hover */
+        }
+
+        /* Ensures the link text padding is applied correctly */
+        .read-more-link-container {
+             /* This class was not fully used in the HTML, but including it here */
+             /* The button styling handles the spacing now */
+        }
+    </style>
+</head>
+<body class="body">
+    
+    <h2>🏛️ THE HISTORY CREATORS 🇮🇳</h2>
+
+    <p class="one">
+        <span class="name">1. Bhimrao Ramji Ambedkar</span> <br>
+        (Bhīmrāo Rāmjī Āmbēḍkar; 14 April 1891 – 6 December 1956) was an **Indian jurist, economist, social reformer** and political leader who chaired the committee that drafted the **Constitution of India**. Ambedkar served as Law and Justice minister in the first cabinet of Jawaharlal Nehru. He later renounced Hinduism, converted to Buddhism and inspired the Dalit Buddhist movement.
+        <a href="https://en.wikipedia.org/wiki/B._R._Ambedkar" class="read-more-btn">Explore more</a>
+    </p>
+    
+    <hr>
+    
+    <p class="two">
+        <span class="name">2. Bhagat Singh</span> <br>
+        (27 September 1907 – 23 March 1931) was an Indian **anti-colonial revolutionary** who participated in the mistaken murder of a junior British police officer in December 1928. He later took part in a largely symbolic bombing of the Central Legislative Assembly in Delhi, which—on the back of sympathetic coverage in Indian-owned newspapers—turned him into a household name and, after his execution at age 23, a **martyr and folk hero** in Northern India.
+        <a href="https://en.wikipedia.org/wiki/Bhagat_Singh" class="read-more-btn">Explore more</a>
+    </p>
+
+</body>
+</html>

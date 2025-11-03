@@ -1,0 +1,120 @@
+/* General Reset and Font (use a simple font for clarity) */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0; /* Light background for the page */
+}
+
+/* --- Main Container Layout --- */
+.menu-container {
+    display: flex;
+    width: 100%;
+    max-width: 1200px; /* Limit width for a banner look */
+    margin: 50px auto; /* Center the container on the page */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Sidebar Styling (Left Section) --- */
+.sidebar {
+    width: 200px; /* Width of the entire left section */
+    background-color: #d00000; /* Dark Red background */
+    color: white;
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+    font-size: 14px;
+}
+
+.logo img {
+    width: 25px;
+    margin-right: 5px;
+    /* This assumes the logo is white/light and on a red background */
+    filter: brightness(0) invert(1); 
+}
+
+.tiffin-text p {
+    font-size: 3.5rem; /* Large font size */
+    font-weight: bold;
+    line-height: 0.9; /* Reduce space between lines */
+    margin: 0;
+    letter-spacing: -2px;
+}
+
+.small-text {
+    font-size: 10px;
+    margin-top: auto; /* Push to the bottom */
+    padding: 0 5px;
+}
+
+/* --- Menu Items Section Layout --- */
+.menu-items {
+    display: flex;
+    flex-grow: 1; /* Take up the remaining space */
+    background-color: white;
+}
+
+.menu-item {
+    flex: 1; /* Each item takes equal width */
+    display: flex;
+    position: relative;
+    /* Create a dividing line between items */
+    border-right: 1px solid #eee; 
+}
+
+.menu-item:last-child {
+    border-right: none; /* No border on the last item */
+}
+
+/* --- Red Bar for Separation (Visible in the image) --- */
+.red-bar {
+    width: 50px; /* Width of the vertical red stripe */
+    background-color: #d00000;
+    /* This creates the vertical red bar effect */
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    z-index: 1; /* Ensure it's behind the content */
+}
+
+/* --- Item Content Styling --- */
+.content {
+    flex-grow: 1;
+    text-align: center;
+    padding: 30px 0;
+    /* Push content to the right of the red bar */
+    padding-left: 50px; 
+    z-index: 2; /* Ensure content is on top of the red bar */
+}
+
+.content h2 {
+    font-size: 2.5rem; /* Menu item title size */
+    color: #444; /* Dark grey color for text */
+    margin-top: 0;
+    margin-bottom: 50px;
+    font-weight: 600;
+}
+
+/* --- Circular Image Styling --- */
+.image-circle {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto;
+    border-radius: 50%; /* Makes the container a circle */
+    overflow: hidden; /* Clips the image into the circle */
+    border: 3px solid black; /* Black border around the circle */
+}
+
+.image-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image covers the circle without distortion */
+}0
